@@ -79,25 +79,28 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Cauê Arruda — Desenvolvedor Web & Criador de Soluções Digitais" },
+      { title: "Portfólio | Cauê Arruda" },
       {
         name: "description",
         content:
           "Portfólio de Cauê Arruda: desenvolvedor web full-stack, técnico em IoT e designer de interfaces. Projetos modernos com React, TypeScript e Tailwind CSS.",
       },
       { name: "author", content: "Cauê Arruda" },
-      { property: "og:title", content: "Cauê Arruda — Portfólio" },
+      { property: "og:title", content: "Portfólio | Cauê Arruda" },
       {
         property: "og:description",
         content:
-          "Desenvolvedor web, técnico em IoT e criador de soluções digitais modernas.",
+          "Portfólio de Cauê Arruda: desenvolvedor web full-stack, técnico em IoT e designer de interfaces. Projetos modernos com React, TypeScript e Tailwind CSS.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Portfólio | Cauê Arruda" },
+      { name: "twitter:description", content: "Portfólio de Cauê Arruda: desenvolvedor web full-stack, técnico em IoT e designer de interfaces. Projetos modernos com React, TypeScript e Tailwind CSS." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/b0c52017-c115-4b27-987b-df457ad43cda/id-preview-7cc8a601--9c9ffa80-02d5-4cd6-bae7-54e381689608.lovable.app-1783562470400.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/b0c52017-c115-4b27-987b-df457ad43cda/id-preview-7cc8a601--9c9ffa80-02d5-4cd6-bae7-54e381689608.lovable.app-1783562470400.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
