@@ -48,7 +48,7 @@
   --radius: 1rem;
 
   /* Palette */
-  --background: oklch(0.984 0.003 247);         /* #F8FAFC */
+  --background: oklch(0.965 0.006 250);         /* #EEF2F7 */
   --foreground: oklch(0.199 0.028 264);         /* #111827 */
 
   --card: oklch(0.278 0.03 260);                /* #1F2937 */
@@ -61,7 +61,7 @@
   --primary-hover: oklch(0.482 0.211 264);      /* #1D4ED8 */
   --primary-foreground: oklch(1 0 0);
 
-  --secondary: oklch(0.928 0.006 264);          /* #E5E7EB */
+  --secondary: oklch(0.918 0.008 255);          /* #DDE3EA */
   --secondary-foreground: oklch(0.199 0.028 264);
 
   --muted: oklch(0.928 0.006 264);
