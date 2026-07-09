@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
 import { ArrowRight, Download, Github, Linkedin, Instagram, Mail, MessageCircle } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import profile from "@/assets/profile.jpg";
 import { SOCIAL, RESUME_URL } from "@/data/portfolio";
+
 
 const socials = [
   { icon: Github, href: SOCIAL.github, label: "GitHub" },
@@ -86,15 +88,15 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <motion.a
-              whileHover={{ y: -2 }}
-              whileTap={{ scale: 0.97 }}
-              href="#projetos"
-              className="group inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary-hover transition-colors shadow-[var(--shadow-glow)]"
-            >
-              Ver Projetos
-              <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
-            </motion.a>
+            <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.97 }}>
+              <Link
+                to="/projetos"
+                className="group inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary-hover transition-colors shadow-[var(--shadow-glow)]"
+              >
+                Ver Projetos
+                <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+              </Link>
+            </motion.div>
             <motion.a
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.97 }}
