@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
 import { ArrowRight, Download, Github, Linkedin, Instagram, Mail, MessageCircle } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import profile from "@/assets/profile.jpg";
 import { SOCIAL, RESUME_URL } from "@/data/portfolio";
+
 
 const socials = [
   { icon: Github, href: SOCIAL.github, label: "GitHub" },
