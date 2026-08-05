@@ -6,7 +6,6 @@ export default function Skills() {
   return (
     <Section id="habilidades">
       <SectionHeader
-        eyebrow="Stack"
         title="Habilidades Profissionais"
         description="Tecnologias que utilizo no dia a dia para criar experiências web modernas."
       />

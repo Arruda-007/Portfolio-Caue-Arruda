@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
 import { ArrowRight, Download, Github, Linkedin, Instagram, Mail, MessageCircle } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import profile from "@/assets/profile.jpg";
+import profile from "@/assets/foto-perfil.png";
 import { SOCIAL, RESUME_URL } from "@/data/portfolio";
 
 
@@ -10,8 +10,6 @@ const socials = [
   { icon: Github, href: SOCIAL.github, label: "GitHub" },
   { icon: Linkedin, href: SOCIAL.linkedin, label: "LinkedIn" },
   { icon: Instagram, href: SOCIAL.instagram, label: "Instagram" },
-  { icon: Mail, href: SOCIAL.email, label: "Email" },
-  { icon: MessageCircle, href: SOCIAL.whatsapp, label: "WhatsApp" },
 ];
 
 export default function Hero() {
@@ -64,12 +62,10 @@ export default function Hero() {
               <Typewriter
                 words={[
                   "Desenvolvedor Web",
-                  "Desenvolvedor Front-end",
-                  "Desenvolvedor Back-end",
+                  "Desenvolvedor Full stack",
                   "Técnico em IoT",
                   "Designer de Interfaces",
                   "Freelancer",
-                  "Criador de Soluções Digitais",
                 ]}
                 loop
                 cursor
@@ -84,7 +80,7 @@ export default function Hero() {
           <p className="mt-6 max-w-xl text-base sm:text-lg text-muted-foreground leading-relaxed">
             Sou apaixonado por tecnologia e desenvolvimento de software. Busco
             criar soluções modernas, eficientes e intuitivas, unindo design,
-            programação e inovação para transformar ideias em projetos reais.
+            programação e inovação para transformar ideias em projetos.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -96,17 +92,7 @@ export default function Hero() {
                 Ver Projetos
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
               </Link>
-            </motion.div>
-            <motion.a
-              whileHover={{ y: -2 }}
-              whileTap={{ scale: 0.97 }}
-              href={RESUME_URL}
-              download
-              className="inline-flex items-center gap-2 rounded-xl border border-border bg-white/70 backdrop-blur px-5 py-3 text-sm font-semibold text-foreground hover:bg-white transition-colors"
-            >
-              <Download size={16} />
-              Download do Currículo
-            </motion.a>
+            </motion.div>     
           </div>
 
           <div className="mt-10 flex items-center gap-3">
@@ -147,7 +133,7 @@ export default function Hero() {
                 className="relative h-64 w-64 sm:h-80 sm:w-80 lg:h-[22rem] lg:w-[22rem] object-cover rounded-full border-4 border-white shadow-[0_20px_60px_-15px_rgba(0,0,0,0.25)]"
                 style={{
                   boxShadow:
-                    "0 0 0 6px rgba(220,38,38,0.15), 0 0 40px rgba(220,38,38,0.35), 0 20px 60px -15px rgba(0,0,0,0.25)",
+                    "0 0 0 6px rgba(220,38,38,0.15), 0 0 40px rgba(45, 6, 153, 0.35), 0 20px 60px -15px rgba(0,0,0,0.25)",
                 }}
               />
             </div>

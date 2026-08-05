@@ -1,11 +1,11 @@
 import { motion } from "framer-motion";
 import { Section, SectionHeader } from "./Section";
-import about from "@/assets/about-illustration.jpg";
+import about from "@/assets/foto-costa.jpeg";
 
 export default function About() {
   return (
     <Section id="sobre">
-      <SectionHeader eyebrow="Sobre mim" title="Um pouco da minha história" />
+      <SectionHeader  title="Um pouco da minha história" />
       <div className="grid lg:grid-cols-2 gap-12 items-center">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
@@ -16,7 +16,7 @@ export default function About() {
         >
           <p>
             Sou <span className="text-foreground font-semibold">Cauê Arruda</span>,
-            formado em Internet das Coisas (IoT) e graduando em Análise e
+            formado em Internet das Coisas (IoT) e graduado em Análise e
             Desenvolvimento de Sistemas.
           </p>
           <p>

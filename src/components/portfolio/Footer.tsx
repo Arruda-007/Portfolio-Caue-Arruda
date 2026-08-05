@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="text-center sm:text-left">
           <div className="text-sm font-semibold text-foreground">© 2026 Cauê Arruda</div>
           <div className="text-xs text-muted-foreground mt-1">
-            Desenvolvido com React + TypeScript + Tailwind CSS
+            Desenvolvido Por Cauê Arruda. Todos os direitos reservados, créditos obrigatórios se utilizado.
           </div>
         </div>
 

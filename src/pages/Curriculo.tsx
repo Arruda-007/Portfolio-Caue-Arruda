@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Download } from "lucide-react";
-import resumeImg from "@/assets/resume-preview.jpg";
-import { RESUME_URL } from "@/data/portfolio";
+import resumeImg from "@/assets/Curriculo portifolio.jpg";
+import resumePdf from "@/assets/Curriculo Caue Arruda.pdf";
 
 export default function Curriculo() {
   return (
@@ -38,7 +38,7 @@ export default function Curriculo() {
         <motion.a
           whileHover={{ y: -2, scale: 1.02 }}
           whileTap={{ scale: 0.98 }}
-          href={RESUME_URL}
+          href={resumePdf}
           download
           className="mt-10 inline-flex items-center gap-2 rounded-2xl bg-primary px-8 py-4 text-base font-semibold text-primary-foreground hover:bg-primary-hover transition-colors shadow-[var(--shadow-glow)]"
         >

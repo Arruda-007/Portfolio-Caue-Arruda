@@ -6,7 +6,6 @@ export default function Tools() {
   return (
     <Section id="ferramentas" className="bg-gradient-to-b from-transparent via-secondary/40 to-transparent">
       <SectionHeader
-        eyebrow="Toolkit"
         title="Ferramentas que utilizo"
         description="Meu ambiente de desenvolvimento diário."
       />

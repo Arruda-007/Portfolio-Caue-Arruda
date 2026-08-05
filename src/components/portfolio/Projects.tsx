@@ -7,7 +7,6 @@ export default function Projects() {
   return (
     <Section id="projetos">
       <SectionHeader
-        eyebrow="Trabalhos"
         title="Projetos"
         description="Uma seleção dos projetos que desenvolvi combinando design e código."
       />
@@ -60,15 +59,7 @@ export default function Projects() {
                   <ExternalLink size={14} />
                   Demonstração
                 </a>
-                <a
-                  href={p.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl border border-border px-3 py-2 text-xs font-semibold text-foreground hover:bg-secondary transition-colors"
-                >
-                  <Github size={14} />
-                  GitHub
-                </a>
+               
               </div>
             </div>
           </motion.article>
