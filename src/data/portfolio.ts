@@ -166,7 +166,7 @@ export const PROJECTS: Project[] = [
       "Após 30 anos promovendo saúde no subúrbio do Rio de Janeiro, o Centro Médico Odontológico de Inhaúma se expandiu a fim de atender a população mais carente na área da oftalmologia. ",
     image: visao,
     tech: ["React", "Tailwind", "TypeScript"],
-    demo: "https://projeto-visao-zeta.vercel.app/",
+    demo: "https://visaovoluntaria.com.br/",
     github: "#",
   },
 ];
